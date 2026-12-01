@@ -10,6 +10,8 @@
 
    装好后提示用户输入：`帮我检查一下论文下载环境`
 
+3. [tree-learning](https://github.com/Hit-Mickey/tree-learning)
+
 ## claude code
 
 1. [academic-research-skills](https://github.com/imbad0202/academic-research-skills)
