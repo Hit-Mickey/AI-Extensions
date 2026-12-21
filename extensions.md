@@ -21,3 +21,9 @@
 ## codex
 
 1. [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex)
+
+2. [CCFA-Skills](https://github.com/mikubaka88/CCFA-Skills)
+
+   安装方式：https://github.com/mikubaka88/CCFA-Skills/blob/main/docs/getting-started/CODEX.md#%E6%8E%A8%E8%8D%90%E5%AE%89%E8%A3%85
+
+   更新方式：https://github.com/mikubaka88/CCFA-Skills/blob/main/docs/getting-started/AUTO_UPDATE.md#%E8%BD%BB%E9%87%8F-release-%E7%9A%84%E6%9B%B4%E6%96%B0
